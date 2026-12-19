@@ -6,7 +6,7 @@ import {
   Stroops,
   fromStroops,
   type PactwrightExtra,
-} from "@pactwright/core";
+} from "@pactwright-kit/core";
 import type { ToolDefinition } from "../tool.ts";
 
 const DEFAULT_TIMEOUT_MS = 10_000;

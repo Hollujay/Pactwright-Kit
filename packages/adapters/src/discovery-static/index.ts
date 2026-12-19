@@ -7,7 +7,7 @@ import {
   StellarAddress,
   toStroops,
   type PactwrightExtra,
-} from "@pactwright/core";
+} from "@pactwright-kit/core";
 import type { Discovery, SearchQuery, SellerListing } from "../types.ts";
 
 export interface StaticSellerEntry {

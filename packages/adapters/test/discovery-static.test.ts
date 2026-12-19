@@ -2,7 +2,7 @@ import { mkdtempSync, rmSync, writeFileSync } from "node:fs";
 import { tmpdir } from "node:os";
 import { join } from "node:path";
 import { afterEach, describe, expect, it } from "vitest";
-import { PactwrightSchemaError, type PactwrightExtra } from "@pactwright/core";
+import { PactwrightSchemaError, type PactwrightExtra } from "@pactwright-kit/core";
 import { DiscoveryStatic, type StaticSellerEntry } from "../src/index.ts";
 
 const SELLER_A = "GA7QYNF7SOWQ3GLR2BGMZEHXAVIRZA4KVWLTJJFC7MGXUA74P7UJVTOO";

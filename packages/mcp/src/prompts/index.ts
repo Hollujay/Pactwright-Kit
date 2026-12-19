@@ -8,7 +8,7 @@ import {
   type Prompt,
   type PromptArgument,
 } from "@modelcontextprotocol/sdk/types.js";
-import { DecimalAmount, Hex64, ModeSchema } from "@pactwright/core";
+import { DecimalAmount, Hex64, ModeSchema } from "@pactwright-kit/core";
 import { z } from "zod";
 
 export interface PromptDefinition<Args extends z.ZodType = z.ZodType> {
