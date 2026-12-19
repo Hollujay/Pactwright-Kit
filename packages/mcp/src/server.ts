@@ -1,7 +1,10 @@
 import { Server } from "@modelcontextprotocol/sdk/server/index.js";
 import { StdioServerTransport } from "@modelcontextprotocol/sdk/server/stdio.js";
-import { CallToolRequestSchema, ListToolsRequestSchema } from "@modelcontextprotocol/sdk/types.js";
-import type { Pactwright } from "@pactwright/agent";
+import {
+  CallToolRequestSchema,
+  ListToolsRequestSchema,
+} from "@modelcontextprotocol/sdk/types.js";
+import type { Pactwright } from "@pactwright-kit/agent";
 import { tools } from "./index.ts";
 import { registerPrompts } from "./prompts/index.ts";
 import type { ToolContext } from "./tool.ts";
